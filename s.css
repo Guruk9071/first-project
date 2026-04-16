@@ -1,0 +1,83 @@
+h1 {
+  color:rgb(255, 255, 255);
+  background-color: rgb(30, 24, 213);
+  text-align: center;
+  padding: 10px;
+  
+  font-family:  "Google Sans", sans-serif;
+  border-radius: 10px;
+  -webkit-text-stroke: 0px green ;
+  letter-spacing: 1px;
+   text-shadow: none;
+   
+
+}
+h2{
+    background-color: rgb(8, 71, 217);
+    font-size: 25px;
+    text-align: center;
+    border-radius: 10px;
+    font-family:"Google Sans", sans-serif ;
+    -webkit-text-stroke: 1px yellow;
+    letter-spacing: 1px;
+    color: rgb(248, 247, 245);
+}
+
+
+p {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: blue;
+  
+}
+
+
+pre{
+     background-color: #ff5733;
+     color: aqua;
+     font-size: x-large;
+}
+
+h4{
+background-color: rgb(211, 129, 22);
+    color: rgb(223, 218, 216);
+    text-align: center;
+    width: 50%;
+    margin: 0 auto;
+    padding: 15px;
+    border-radius: 15px ;
+   
+    border-top: 5px dashed red;
+    border: 5px solid rgb(35, 114, 39);
+     border-left: 5px solid yellow;
+     box-shadow: 6px 6px 5px rgb(124, 153, 51);
+}
+h3{
+color: white;
+background-color: rgb(115, 138, 243);
+border-radius: 10px;
+border-left: 2px solid yellow;
+}
+audio{
+
+    width: 100%;
+    box-shadow: 5px 5px 30px blue;
+    
+}
+video{
+
+    box-shadow: 1px 1px 15px yellow;
+}
+body{
+
+    background-color: black;
+}
+hr{
+width: 70%;
+    border: 1px solid navy;
+}
+h5{
+
+    color: white;
+    font-size: medium;
+}
